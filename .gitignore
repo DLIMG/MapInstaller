@@ -1,0 +1,6 @@
+/.idea
+/.vscode
+/GDAL-3.4.2-cp37-cp37m-win_amd64.whl
+/LICENSE
+/tests
+/__pycache__
